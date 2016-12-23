@@ -30,4 +30,4 @@ What may fail:
      id: ?,
    }
 ]
-Raise an exception or an error ?
+Raise exceptions or error ?
